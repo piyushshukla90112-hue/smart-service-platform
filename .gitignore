@@ -12,4 +12,4 @@ zip.js
 Thumbs.db
 Smart_Service_Platform.zip
 server/uploads/*
-!server/uploads/seed/git rm -r --cached .
+!server/uploads/seed/

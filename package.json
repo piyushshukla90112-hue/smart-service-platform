@@ -1,0 +1,22 @@
+{
+  "name": "smart-service-management-booking-platform",
+  "version": "1.0.0",
+  "description": "Smart Service Management & Booking Platform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm install --prefix client && npm install --prefix server",
+    "dev": "node dev.js",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "check:images": "npm run check:images --prefix server",
+    "test:e2e": "node ./node_modules/@playwright/test/cli.js test",
+    "build": "npm run build --prefix client",
+    "zip": "node zip.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "adm-zip": "^0.5.16"
+  }
+}
